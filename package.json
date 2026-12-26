@@ -1,6 +1,6 @@
 {
   "name": "pi-speed-mode",
-  "version": "0.0.0",
+  "version": "0.0.1",
   "description": "Switch the current Pi model between standard, fast, and ultrafast inference speed.",
   "keywords": [
     "anthropic",
