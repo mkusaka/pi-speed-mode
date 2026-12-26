@@ -7,8 +7,10 @@ Faster modes cost more. Check your provider's pricing first.
 ## Install
 
 ```sh
-pi install npm:pi-speed-mode
+pi install git:github.com/mkusaka/pi-speed-mode
 ```
+
+The npm package is not published yet. Once it is, use `pi install npm:pi-speed-mode`.
 
 ## Usage
 
@@ -43,7 +45,7 @@ The mode is saved in the session. At startup the order is `--speed-mode`, the se
 
 ## Supported models
 
-The built-in table is [src/defaults.json](src/defaults.json), keyed by provider and model ID. It covers `openai`, `openai-codex`, and `anthropic`. Models that are not listed only get `standard`. Whether your account or plan may use a mode is up to the provider.
+The built-in table is [src/defaults.json](src/defaults.json), keyed by provider and model ID. It covers `openai`, `openai-codex`, and `anthropic`. Ultrafast is listed for `gpt-6.2-astra`, `gpt-6.2-sol`, `gpt-6.1-sol`, and `gpt-6-astra`. Models that are not listed only get `standard`. Whether your account or plan may use a mode is up to the provider.
 
 Two Claude models are off by default:
 
