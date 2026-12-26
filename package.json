@@ -1,0 +1,69 @@
+{
+  "name": "pi-speed-mode",
+  "version": "0.0.0",
+  "description": "Switch the current Pi model between standard, fast, and ultrafast inference speed.",
+  "keywords": [
+    "anthropic",
+    "fast-mode",
+    "openai",
+    "pi-extension",
+    "pi-package",
+    "service-tier",
+    "ultrafast"
+  ],
+  "homepage": "https://github.com/mkusaka/pi-speed-mode#readme",
+  "bugs": {
+    "url": "https://github.com/mkusaka/pi-speed-mode/issues"
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mkusaka/pi-speed-mode.git"
+  },
+  "files": [
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "type": "module",
+  "main": "./src/index.ts",
+  "types": "./src/index.ts",
+  "exports": {
+    ".": {
+      "types": "./src/index.ts",
+      "import": "./src/index.ts"
+    }
+  },
+  "publishConfig": {
+    "access": "public",
+    "registry": "https://registry.npmjs.org/"
+  },
+  "scripts": {
+    "format": "oxfmt --check .",
+    "format:fix": "oxfmt --write .",
+    "lint": "oxlint src test",
+    "test": "node --test test/*.test.ts",
+    "typecheck": "tsc --noEmit",
+    "check": "pnpm run format && pnpm run lint && pnpm run typecheck && pnpm run test",
+    "prepack": "pnpm run check"
+  },
+  "devDependencies": {
+    "@earendil-works/pi-coding-agent": "^1.8.0",
+    "@types/node": "^26.6.11",
+    "oxfmt": "0.81.0",
+    "oxlint": "1.96.0",
+    "typescript": "^7.0.2"
+  },
+  "peerDependencies": {
+    "@earendil-works/pi-coding-agent": "*"
+  },
+  "engines": {
+    "node": ">=22.18.0"
+  },
+  "packageManager": "pnpm@12.26.0",
+  "pi": {
+    "extensions": [
+      "./src/index.ts"
+    ]
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "openai": {
+    "models": {
+      "gpt-6.3-astra": ["fast"],
+      "gpt-6.2-astra": ["fast", "ultrafast"],
+      "gpt-6.2-sol": ["fast", "ultrafast"],
+      "gpt-6.1-sol": ["fast", "ultrafast"],
+      "gpt-6.1-terra": ["fast"],
+      "gpt-6-astra": ["fast", "ultrafast"],
+      "gpt-6-sol": ["fast"],
+      "gpt-6-luna": ["fast"],
+      "gpt-5.6-sol": ["fast"],
+      "gpt-5.6-terra": ["fast"],
+      "gpt-5.6-luna": ["fast"],
+      "gpt-5.5": ["fast"],
+      "gpt-5.4": ["fast"],
+      "gpt-5.4-mini": ["fast"],
+      "gpt-5.2": ["fast"],
+      "gpt-5.1": ["fast"],
+      "gpt-4.1": ["fast"],
+      "gpt-4.1-mini": ["fast"],
+      "gpt-4o": ["fast"],
+      "gpt-4o-mini": ["fast"]
+    }
+  },
+  "openai-codex": {
+    "models": {
+      "gpt-6.3-astra": ["fast"],
+      "gpt-6.2-astra": ["fast", "ultrafast"],
+      "gpt-6.2-sol": ["fast", "ultrafast"],
+      "gpt-6.1-sol": ["fast", "ultrafast"],
+      "gpt-6.1-terra": ["fast"],
+      "gpt-6-astra": ["fast", "ultrafast"],
+      "gpt-6-sol": ["fast"],
+      "gpt-6-luna": ["fast"]
+    }
+  },
+  "anthropic": {
+    "models": {
+      "claude-fable-5-2": ["fast"],
+      "claude-mythos-5-2": ["fast"],
+      "claude-opus-5-6": [],
+      "claude-opus-5-5": ["fast"]
+    }
+  }
+}
