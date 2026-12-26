@@ -85,7 +85,7 @@ Two Claude models are off by default:
 
 ## Limitations
 
-- Pi's cost display does not account for ultrafast or for Claude fast mode, so real cost is higher than shown. With ChatGPT sign-in on the `openai` provider, fast is not counted either: responses report `service_tier: "default"` even when the request ran faster.
+- Pi's cost display does not account for ultrafast or for Claude fast mode, so real cost is higher than shown. With ChatGPT sign-in (the `openai` or `openai-codex` provider), fast is not counted either: responses report `service_tier: "default"` even when the request ran faster.
 - Virtual models are not supported: the requests they route to another model are left unchanged.
 
 ## Release
